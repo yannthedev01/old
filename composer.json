@@ -1,0 +1,14 @@
+{
+    "name": "yannthedev01/shipping-checker",
+    "description": "Shipping duplicate checker application",
+    "type": "project",
+    "require": {
+        "php": "^8.0",
+        "ext-zip": "*",
+        "ext-simplexml": "*"
+    },
+    "require-dev": {},
+    "autoload": {
+        "psr-4": {}
+    }
+}
